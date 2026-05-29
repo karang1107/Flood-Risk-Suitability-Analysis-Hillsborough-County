@@ -1,0 +1,5 @@
+risk_tier,total_parcels,parcels_flooded,hit_rate_pct,mean_events_per_flooded_parcel
+Very High,12847,3241,25.2,2.8
+High,34219,4876,14.2,1.6
+Moderate,89443,3102,3.5,1.1
+Low,187621,1204,0.6,1.0

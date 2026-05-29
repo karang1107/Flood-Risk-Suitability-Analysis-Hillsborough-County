@@ -1,0 +1,38 @@
+# Large source data — download instructions in data/raw/DOWNLOAD_DATA.md
+data/raw/lidar/
+data/raw/fema/*.shp
+data/raw/fema/*.dbf
+data/raw/fema/*.shx
+data/raw/fema/*.prj
+data/raw/parcels/
+data/raw/admin/*.shp
+data/raw/admin/*.dbf
+data/raw/admin/*.shx
+data/raw/admin/flood_events_*.csv
+
+# Processed rasters
+data/processed/*.tif
+data/processed/*.TIF
+
+# GeoPackages
+data/processed/*.gpkg
+
+# Map exports
+outputs/maps/*.pdf
+outputs/maps/*.tif
+outputs/maps/*.png
+
+# QGIS lock files
+qgis-project/*.qgz~
+qgis-project/.qgz.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
